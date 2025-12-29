@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-29T12:19:59 IST" name="Suite" finished-at="2025-12-29T12:20:53 IST" duration-ms="54203">
+    <groups>
+    </groups>
+    <test started-at="2025-12-29T12:19:59 IST" name="OrangeHRMLoginTestWithChrome" finished-at="2025-12-29T12:20:20 IST" duration-ms="21029">
+      <class name="com.PageObjectModel.LoginTest">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:com.PageObjectModel.LoginTest@7d20d0b]" started-at="2025-12-29T12:19:59 IST" name="setupReport" finished-at="2025-12-29T12:19:59 IST" duration-ms="196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method is-config="true" signature="launchBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.PageObjectModel.LoginTest@7d20d0b]" started-at="2025-12-29T12:19:59 IST" name="launchBrowser" finished-at="2025-12-29T12:20:14 IST" duration-ms="14643" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://opensource-demo.orangehrmlive.com/web/index.php/auth/login]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="loginTest()[pri:0, instance:com.PageObjectModel.LoginTest@7d20d0b]" started-at="2025-12-29T12:20:14 IST" name="loginTest" finished-at="2025-12-29T12:20:19 IST" duration-ms="5134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.PageObjectModel.LoginTest@7d20d0b]" started-at="2025-12-29T12:20:19 IST" name="tearDown" finished-at="2025-12-29T12:20:20 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="generateReport()[pri:0, instance:com.PageObjectModel.LoginTest@7d20d0b]" started-at="2025-12-29T12:20:20 IST" name="generateReport" finished-at="2025-12-29T12:20:20 IST" duration-ms="687" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- generateReport -->
+      </class> <!-- com.PageObjectModel.LoginTest -->
+    </test> <!-- OrangeHRMLoginTestWithChrome -->
+    <test started-at="2025-12-29T12:20:20 IST" name="OrangeHRMLoginTestWithEdge" finished-at="2025-12-29T12:20:33 IST" duration-ms="13053">
+      <class name="com.PageObjectModel.LoginTest">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:com.PageObjectModel.LoginTest@3af9c5b7]" started-at="2025-12-29T12:20:20 IST" name="setupReport" finished-at="2025-12-29T12:20:20 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method is-config="true" signature="launchBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.PageObjectModel.LoginTest@3af9c5b7]" started-at="2025-12-29T12:20:20 IST" name="launchBrowser" finished-at="2025-12-29T12:20:30 IST" duration-ms="9751" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://opensource-demo.orangehrmlive.com/web/index.php/auth/login]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="loginTest()[pri:0, instance:com.PageObjectModel.LoginTest@3af9c5b7]" started-at="2025-12-29T12:20:30 IST" name="loginTest" finished-at="2025-12-29T12:20:33 IST" duration-ms="3035" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.PageObjectModel.LoginTest@3af9c5b7]" started-at="2025-12-29T12:20:33 IST" name="tearDown" finished-at="2025-12-29T12:20:33 IST" duration-ms="205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="generateReport()[pri:0, instance:com.PageObjectModel.LoginTest@3af9c5b7]" started-at="2025-12-29T12:20:33 IST" name="generateReport" finished-at="2025-12-29T12:20:33 IST" duration-ms="53" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- generateReport -->
+      </class> <!-- com.PageObjectModel.LoginTest -->
+    </test> <!-- OrangeHRMLoginTestWithEdge -->
+    <test started-at="2025-12-29T12:20:33 IST" name="OrangeHRMLoginTestWithFirefox" finished-at="2025-12-29T12:20:53 IST" duration-ms="20050">
+      <class name="com.PageObjectModel.LoginTest">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:com.PageObjectModel.LoginTest@ed7f8b4]" started-at="2025-12-29T12:20:33 IST" name="setupReport" finished-at="2025-12-29T12:20:33 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method is-config="true" signature="launchBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.PageObjectModel.LoginTest@ed7f8b4]" started-at="2025-12-29T12:20:33 IST" name="launchBrowser" finished-at="2025-12-29T12:20:46 IST" duration-ms="12794" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://opensource-demo.orangehrmlive.com/web/index.php/auth/login]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="loginTest()[pri:0, instance:com.PageObjectModel.LoginTest@ed7f8b4]" started-at="2025-12-29T12:20:46 IST" name="loginTest" finished-at="2025-12-29T12:20:52 IST" duration-ms="6107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.PageObjectModel.LoginTest@ed7f8b4]" started-at="2025-12-29T12:20:52 IST" name="tearDown" finished-at="2025-12-29T12:20:53 IST" duration-ms="1037" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="generateReport()[pri:0, instance:com.PageObjectModel.LoginTest@ed7f8b4]" started-at="2025-12-29T12:20:53 IST" name="generateReport" finished-at="2025-12-29T12:20:53 IST" duration-ms="108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- generateReport -->
+      </class> <!-- com.PageObjectModel.LoginTest -->
+    </test> <!-- OrangeHRMLoginTestWithFirefox -->
+  </suite> <!-- Suite -->
+</testng-results>
